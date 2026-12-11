@@ -20,6 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://dmioj8m2ictx0" path="res://textures/single_tiles/tutorial_walk.svg" id="17_368ro"]
 [ext_resource type="Texture2D" uid="uid://gnjbq4pqnnct" path="res://textures/single_tiles/obsidian.svg" id="18_3ca7f"]
 [ext_resource type="Texture2D" uid="uid://d2tn4bh5ciqki" path="res://textures/bucket/Bucket.webp" id="18_kogck"]
+[ext_resource type="Texture2D" uid="uid://b0batinfp5usf" path="res://textures/backgrounds/cave.svg" id="21_kogck"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_368ro"]
 texture = ExtResource("16_u6cys")
@@ -746,6 +747,12 @@ position = Vector2(1428, -2088)
 scale = Vector2(-15.645269, 8.446474)
 
 [node name="Cutscene10" type="AnimationPlayer" parent="TriggerZones/TriggerZone10" unique_id=377039860]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1643645056]
+z_index = -1
+position = Vector2(711.00006, -1359)
+scale = Vector2(0.6763889, 1.0425926)
+texture = ExtResource("21_kogck")
 
 [connection signal="body_entered" from="TriggerZones/TriggerZone1" to="TriggerZones/TriggerZone1" method="_on_body_entered"]
 [connection signal="body_entered" from="TriggerZones/TriggerZone2" to="TriggerZones/TriggerZone2" method="_on_body_entered"]
