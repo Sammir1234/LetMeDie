@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://70xryoj1wns3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(20, 58)
+
+[node name="TriggerZone" type="Area2D" unique_id=1355866767]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1160263584]
+shape = SubResource("RectangleShape2D_g4v7s")

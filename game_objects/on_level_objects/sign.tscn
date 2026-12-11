@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d50kgtkr4clr"]
+
+[ext_resource type="Texture2D" uid="uid://sd81x8k7dlrx" path="res://textures/placeholders/sign.png" id="1_inphg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(10.869999, 8.400001)
+
+[node name="Sign" type="Node" unique_id=300082772]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1952532519]
+texture = ExtResource("1_inphg")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1615129342]
+scale = Vector2(1, 1.0039654)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2123444560]
+position = Vector2(-5.500003, -102.000015)
+scale = Vector2(100, 100)
+shape = SubResource("RectangleShape2D_g4v7s")

@@ -4,8 +4,8 @@ extends Area2D
 signal bounce_requested(direction: Vector2)
 
 # Параметры
-const SIDE_OFFSET = 50.0 # Расстояние от игрока до меча при горизонтальной атаке
-const VERTICAL_OFFSET = 50.0 # Расстояние от игрока до меча при вертикальной атаке
+const SIDE_OFFSET = 100.0 # Расстояние от игрока до меча при горизонтальной атаке
+const VERTICAL_OFFSET = 100.0 # Расстояние от игрока до меча при вертикальной атаке
 
 const BOUNCE_HORIZONTAL = 450.0 # Сила горизонтального отскока
 const BOUNCE_VERTICAL = 500.0 # Сила вертикального отскока

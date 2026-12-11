@@ -2,14 +2,14 @@ extends CharacterBody2D
 
 # Параметры
 # Базовое движение
-const SPEED = 300.0 # Скорость
-const ACCELERATION = 800.0 # Ускорение
+const SPEED = 450.0 # Скорость
+const ACCELERATION = 1000.0 # Ускорение
 const FRICTION = 1000.0 # Торможение
-const JUMP_VELOCITY = -400.0 # Сила прыжка
+const JUMP_VELOCITY = -450.0 # Сила прыжка
 
 # Параметры отпрыгивания от стены
-const WALL_JUMP_VELOCITY = -400.0 # Сила прыжка при отпрыгивании
-const WALL_JUMP_PUSH = 300.0 # Сила отталкивания от стены
+const WALL_JUMP_VELOCITY = -450.0 # Сила прыжка при отпрыгивании
+const WALL_JUMP_PUSH = 350.0 # Сила отталкивания от стены
 const WALL_JUMP_LOCK_TIME = 0.1 # Задержка при отпрыгивании
 
 var wall_jump_direction = 0.0
@@ -29,7 +29,7 @@ var last_vertical_direction = Vector2.ZERO # Направление вертик
 var last_vertical_press_time = 0
 
 # Текущая зона
-var current_zone: int = -1
+var current_trap: int = -1
 
 # Атака мечом
 @onready var sword_attack = $SwordAttack
@@ -57,12 +57,10 @@ func die() -> void:
 		return
 	
 	is_dead = true
-	print(current_zone)
-	if current_zone != -1:
-		Global.register_zone_death(current_zone)
-		
-	print(Global.zone_death_count)
-	
+	if current_trap != -1:
+		Global.register_death(current_trap)
+	print(Global.trap_death_count)
+	print(Global.total_death_count)
 	velocity = Vector2.ZERO
 	set_physics_process(false)
 	
@@ -148,7 +146,8 @@ func _physics_process(delta: float) -> void:
 		var collider = collision.get_collider()
 
 		# Проверяем, что столкновение произошло с TileMapLayer
-		if collision.get_collider().name == "TileMapTraps":
+		if collision.get_collider().is_in_group("Traps"):
+			current_trap = collider.trap_id
 			die()
 		if collision.get_collider().name == "WinFlag":
 			win()
