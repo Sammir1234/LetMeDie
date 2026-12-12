@@ -573,7 +573,7 @@ tile_set = SubResource("TileSet_3ca7f")
 
 [node name="MainChar" parent="." unique_id=1468150298 instance=ExtResource("4_d5x7l")]
 z_index = 5
-position = Vector2(-83.99999, -5.9999995)
+position = Vector2(47.999992, -875.99994)
 scale = Vector2(0.8, 0.8)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=496832952]
@@ -632,8 +632,12 @@ tile_map_data = PackedByteArray("AAAKAAAAAgADAAIAAGAKAP//AgADAAIAAGAKAP7/AgADAAI
 script = ExtResource("8_pb8y7")
 trap_id = 3
 
+[node name="Trap4" parent="Traps" unique_id=159485439 groups=["Traps"] instance=ExtResource("6_3ca7f")]
+tile_map_data = PackedByteArray("AAAJAPf/AgADAAIAAFAKAPn/AgADAAIAAAALAPn/AgADAAIAAAAMAPn/AgADAAIAAAANAPn/AgADAAIAAAAPAPn/AgADAAIAAAAQAPn/AgADAAIAAAA=")
+script = ExtResource("8_pb8y7")
+trap_id = 4
+
 [node name="Trap5" parent="Traps" unique_id=1825067938 groups=["Traps"] instance=ExtResource("6_3ca7f")]
-visible = false
 tile_map_data = PackedByteArray("AAARAPb/AgADAAIAAEA=")
 script = ExtResource("8_pb8y7")
 trap_id = 5
@@ -662,11 +666,6 @@ trap_id = 9
 tile_map_data = PackedByteArray("AAD8//j/AgADAAIAAGD7//X/AgADAAIAAFD8//L/AgADAAIAAGD7/+//AgADAAIAAFA=")
 script = ExtResource("8_pb8y7")
 trap_id = 10
-
-[node name="Trap4" parent="Traps" unique_id=159485439 groups=["Traps"] instance=ExtResource("6_3ca7f")]
-tile_map_data = PackedByteArray("AAAJAPf/AgADAAIAAFAKAPn/AgADAAIAAAALAPn/AgADAAIAAAAMAPn/AgADAAIAAAANAPn/AgADAAIAAAAPAPn/AgADAAIAAAAQAPn/AgADAAIAAAA=")
-script = ExtResource("8_pb8y7")
-trap_id = 4
 
 [node name="Trap11" parent="Traps" unique_id=286730356 groups=["Traps"] instance=ExtResource("6_3ca7f")]
 tile_map_data = PackedByteArray("AAAPAOv/AgADAAIAAAAQAOv/AgADAAIAAAASAOv/AgADAAIAAAATAOv/AgADAAIAAAAUAOv/AgADAAIAAAAVAOv/AgADAAIAAAAWAOv/AgADAAIAAAAXAOv/AgADAAIAAAAYAOv/AgADAAIAAAAZAOv/AgADAAIAAAAaAOv/AgADAAIAAAAbAOv/AgADAAIAAAA=")
