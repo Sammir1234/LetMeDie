@@ -573,7 +573,7 @@ tile_set = SubResource("TileSet_3ca7f")
 
 [node name="MainChar" parent="." unique_id=1468150298 instance=ExtResource("4_d5x7l")]
 z_index = 5
-position = Vector2(47.999992, -875.99994)
+position = Vector2(-83.99999, -5.9999995)
 scale = Vector2(0.8, 0.8)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=496832952]
